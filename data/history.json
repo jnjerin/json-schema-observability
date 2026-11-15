@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-08T05:30:42.129Z",
-  "totalRuns": 36,
+  "lastUpdated": "2026-11-15T05:50:48.734Z",
+  "totalRuns": 37,
   "entries": [
     {
       "runId": "6bddd149-2f1e-4817-988f-19f4a211c0e4",
@@ -253,6 +253,13 @@
       "ajvWeeklyDownloads": 521030617,
       "jsonSchemaRepoCount": 5021,
       "jsonSchemaSpecStars": 5210
+    },
+    {
+      "runId": "bbf331d3-b233-444b-8758-206e05d48b09",
+      "collectedAt": "2026-11-15T05:50:48.734Z",
+      "ajvWeeklyDownloads": 521415192,
+      "jsonSchemaRepoCount": 5278,
+      "jsonSchemaSpecStars": 5222
     }
   ]
 }
