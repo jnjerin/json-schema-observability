@@ -1,0 +1,104 @@
+{
+  "runId": "ea344605-6d06-491a-a413-8eca7c0f75b3",
+  "collectedAt": "2026-12-20T04:29:38.779Z",
+  "npm": {
+    "collectedAt": "2026-12-20T04:29:37.359Z",
+    "collectedAtUnix": 1797740977359,
+    "packages": [
+      {
+        "package": "ajv",
+        "downloads": 579838277,
+        "start": "2026-12-12",
+        "end": "2026-12-18"
+      },
+      {
+        "package": "jsonschema",
+        "downloads": 9154592,
+        "start": "2026-12-12",
+        "end": "2026-12-18"
+      },
+      {
+        "package": "@hyperjump/json-schema",
+        "downloads": 511561,
+        "start": "2026-12-12",
+        "end": "2026-12-18"
+      },
+      {
+        "package": "ajv-formats",
+        "downloads": 235594681,
+        "start": "2026-12-12",
+        "end": "2026-12-18"
+      }
+    ]
+  },
+  "github": {
+    "collectedAt": "2026-12-20T04:29:37.387Z",
+    "collectedAtUnix": 1797740977387,
+    "repos": [
+      {
+        "topic": "json-schema",
+        "totalCount": 6241,
+        "isApproximate": false
+      }
+    ]
+  },
+  "orgHealth": {
+    "collectedAt": "2026-12-20T04:29:37.389Z",
+    "collectedAtUnix": 1797740977389,
+    "organization": "json-schema-org",
+    "repositories": [
+      {
+        "owner": "json-schema-org",
+        "repo": "json-schema-spec",
+        "fullName": "json-schema-org/json-schema-spec",
+        "description": "The JSON Schema specification",
+        "stars": 5261,
+        "forks": 493,
+        "openIssues": 91,
+        "watchers": 5261,
+        "isArchived": false,
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-15T20:44:33Z"
+      },
+      {
+        "owner": "json-schema-org",
+        "repo": "website",
+        "fullName": "json-schema-org/website",
+        "description": "JSON Schema website",
+        "stars": 186,
+        "forks": 569,
+        "openIssues": 482,
+        "watchers": 186,
+        "isArchived": false,
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-20T04:26:08Z"
+      },
+      {
+        "owner": "json-schema-org",
+        "repo": "community",
+        "fullName": "json-schema-org/community",
+        "description": "A space to discuss community and organisational related things",
+        "stars": 138,
+        "forks": 80,
+        "openIssues": 41,
+        "watchers": 138,
+        "isArchived": false,
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-09-09T13:57:36Z"
+      },
+      {
+        "owner": "json-schema-org",
+        "repo": "JSON-Schema-Test-Suite",
+        "fullName": "json-schema-org/JSON-Schema-Test-Suite",
+        "description": "A language agnostic test suite for the JSON Schema specifications",
+        "stars": 764,
+        "forks": 358,
+        "openIssues": 83,
+        "watchers": 764,
+        "isArchived": false,
+        "defaultBranch": "main",
+        "lastPushedAt": "2026-12-16T21:21:10Z"
+      }
+    ]
+  }
+}
